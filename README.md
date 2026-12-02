@@ -22,8 +22,8 @@ i build software and spend my time around engineering, history, and hardware
 
 ### recent stars
 
+- [kageroumado/piru](https://github.com/kageroumado/piru) - Dose journal for iPhone, Apple Watch, Android and Mac, with pharmacokinetic timelines, interaction warnings and an offline substance library
 - [ahatem/IoskeleyMono](https://github.com/ahatem/IoskeleyMono) - An open programming typeface built on Iosevka. Compact, geometric, and tuned for editors and terminals.
 - [Kevin-Liu-01/Katagami](https://github.com/Kevin-Liu-01/Katagami) - Katagami is a free, open-source type family in five member fonts (Sans, Round, Text, Serif, Mono), set for 234 languages. Aa⁠ Ω Ж ⁠Ա ⁠ა ⁠א ⁠ሀ ⁠ع अ⁠ অ⁠ த あ ⁠한 型紙
 - [ozarkgarage/AndroidNavAutomator](https://github.com/ozarkgarage/AndroidNavAutomator) - Turns the screen on and loads navigation app when power is connected
 - [caddyserver/caddy](https://github.com/caddyserver/caddy) - Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
-- [LF-Decentralized-Trust-labs/cbweb3](https://github.com/LF-Decentralized-Trust-labs/cbweb3) - CBWeb3 — cross-border payments with CBDC settlement (PvP/HTLC and AMM scenarios). An LF Decentralized Trust lab.
